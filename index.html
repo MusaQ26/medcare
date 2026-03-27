@@ -1,17 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MedCare — AI-Powered Healthcare at Your Fingertips</title>
-    <meta name="description" content="MedCare provides AI-powered symptom analysis, nearby hospital locations, and instant doctor consultations via chat.">
+    <meta name="description"
+        content="MedCare provides AI-powered symptom analysis, nearby hospital locations, and instant doctor consultations via chat.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
     <!-- Animated Background Particles -->
     <canvas id="particles-canvas"></canvas>
@@ -44,7 +49,8 @@
                     <span>HIPAA Compliant & Secure</span>
                 </div>
                 <h1>Your Health, <span class="gradient-text">Reimagined</span> with AI</h1>
-                <p class="hero-subtitle">Get instant AI-powered symptom analysis, find nearby hospitals, and consult with certified doctors — all from one place.</p>
+                <p class="hero-subtitle">Get instant AI-powered symptom analysis, find nearby hospitals, and consult
+                    with certified doctors — all from one place.</p>
                 <div class="hero-actions">
                     <a href="#symptoms" class="btn btn-primary" id="hero-cta-symptoms">
                         <i class="fas fa-stethoscope"></i>
@@ -77,7 +83,8 @@
         </div>
         <div class="hero-wave">
             <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
-                <path d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,75 1440,60 L1440,120 L0,120 Z" fill="var(--bg-secondary)"/>
+                <path d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,75 1440,60 L1440,120 L0,120 Z"
+                    fill="var(--bg-secondary)" />
             </svg>
         </div>
     </section>
@@ -96,7 +103,8 @@
                         <i class="fas fa-brain"></i>
                     </div>
                     <h3>AI Symptom Checker</h3>
-                    <p>Describe your symptoms and our AI analyzes them to suggest possible conditions, severity, and recommended actions.</p>
+                    <p>Describe your symptoms and our AI analyzes them to suggest possible conditions, severity, and
+                        recommended actions.</p>
                     <span class="feature-link">Try Now <i class="fas fa-arrow-right"></i></span>
                 </a>
                 <a href="#hospitals" class="feature-card" id="feature-hospitals">
@@ -104,7 +112,8 @@
                         <i class="fas fa-hospital"></i>
                     </div>
                     <h3>Hospital Finder</h3>
-                    <p>Discover nearby hospitals and clinics with real-time directions, ratings, and emergency room availability.</p>
+                    <p>Discover nearby hospitals and clinics with real-time directions, ratings, and emergency room
+                        availability.</p>
                     <span class="feature-link">Find Nearby <i class="fas fa-arrow-right"></i></span>
                 </a>
                 <a href="#doctors" class="feature-card" id="feature-doctors">
@@ -112,7 +121,8 @@
                         <i class="fas fa-user-md"></i>
                     </div>
                     <h3>Doctor Chat</h3>
-                    <p>Connect instantly with verified doctors for professional medical advice through our secure chat platform.</p>
+                    <p>Connect instantly with verified doctors for professional medical advice through our secure chat
+                        platform.</p>
                     <span class="feature-link">Chat Now <i class="fas fa-arrow-right"></i></span>
                 </a>
             </div>
@@ -134,14 +144,22 @@
                     <div class="body-part-selector">
                         <h4><i class="fas fa-body"></i> Select affected area</h4>
                         <div class="body-parts-grid">
-                            <button class="body-part-btn" data-part="head" id="bp-head"><i class="fas fa-head-side-virus"></i> Head</button>
-                            <button class="body-part-btn" data-part="chest" id="bp-chest"><i class="fas fa-lungs"></i> Chest</button>
-                            <button class="body-part-btn" data-part="stomach" id="bp-stomach"><i class="fas fa-stomach"></i> Stomach</button>
-                            <button class="body-part-btn" data-part="throat" id="bp-throat"><i class="fas fa-head-side-cough"></i> Throat</button>
-                            <button class="body-part-btn" data-part="skin" id="bp-skin"><i class="fas fa-hand-dots"></i> Skin</button>
-                            <button class="body-part-btn" data-part="joints" id="bp-joints"><i class="fas fa-bone"></i> Joints</button>
-                            <button class="body-part-btn" data-part="back" id="bp-back"><i class="fas fa-person"></i> Back</button>
-                            <button class="body-part-btn" data-part="general" id="bp-general"><i class="fas fa-virus"></i> General</button>
+                            <button class="body-part-btn" data-part="head" id="bp-head"><i
+                                    class="fas fa-head-side-virus"></i> Head</button>
+                            <button class="body-part-btn" data-part="chest" id="bp-chest"><i class="fas fa-lungs"></i>
+                                Chest</button>
+                            <button class="body-part-btn" data-part="stomach" id="bp-stomach"><i
+                                    class="fas fa-stomach"></i> Stomach</button>
+                            <button class="body-part-btn" data-part="throat" id="bp-throat"><i
+                                    class="fas fa-head-side-cough"></i> Throat</button>
+                            <button class="body-part-btn" data-part="skin" id="bp-skin"><i class="fas fa-hand-dots"></i>
+                                Skin</button>
+                            <button class="body-part-btn" data-part="joints" id="bp-joints"><i class="fas fa-bone"></i>
+                                Joints</button>
+                            <button class="body-part-btn" data-part="back" id="bp-back"><i class="fas fa-person"></i>
+                                Back</button>
+                            <button class="body-part-btn" data-part="general" id="bp-general"><i
+                                    class="fas fa-virus"></i> General</button>
                         </div>
                     </div>
 
@@ -162,7 +180,8 @@
                     <!-- Additional Info -->
                     <div class="additional-info">
                         <label for="symptomDescription">Additional details (optional)</label>
-                        <textarea id="symptomDescription" placeholder="Describe when symptoms started, severity, any medications you're taking..."></textarea>
+                        <textarea id="symptomDescription"
+                            placeholder="Describe when symptoms started, severity, any medications you're taking..."></textarea>
                     </div>
 
                     <div class="age-gender-row">
@@ -300,7 +319,8 @@
                         <i class="fas fa-heartbeat"></i>
                         <span>Med<strong>Care</strong></span>
                     </a>
-                    <p>AI-powered healthcare at your fingertips. Get instant symptom analysis, find hospitals, and consult doctors.</p>
+                    <p>AI-powered healthcare at your fingertips. Get instant symptom analysis, find hospitals, and
+                        consult doctors.</p>
                     <div class="footer-socials">
                         <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
                         <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
@@ -329,7 +349,8 @@
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 MedCare. All rights reserved.</p>
-                <p class="disclaimer"><i class="fas fa-exclamation-triangle"></i> This app provides general health information and is not a substitute for professional medical advice.</p>
+                <p class="disclaimer"><i class="fas fa-exclamation-triangle"></i> This app provides general health
+                    information and is not a substitute for professional medical advice.</p>
             </div>
         </div>
     </footer>
@@ -337,4 +358,5 @@
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
     <script src="app.js"></script>
 </body>
+
 </html>
